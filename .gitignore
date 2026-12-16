@@ -8,3 +8,8 @@ stream_app4.py
 streamlit_app.py
 streamlit_app2.py
 streamlit5.py
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
