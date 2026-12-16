@@ -1,12 +1,12 @@
-
-
-
-
 import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
+from modelpredictive import train_model as train_lightgbm_model
+from modelpredictive import predict_match as predict_lightgbm_match
+from model import train_model as train_xgboost_model
+from model import predict_match as predict_xgboost_match
 
 # -----------------------------------------
 # 1. Streamlit Page Configuration
@@ -1136,10 +1136,7 @@ st.write(f"**Away Team:** {away_team}")
 # XGBoost imports shared pre-match features from modelpredictive.py.
 # ==============================================================
 
-from modelpredictive import train_model as train_lightgbm_model
-from modelpredictive import predict_match as predict_lightgbm_match
-from model import train_model as train_xgboost_model
-from model import predict_match as predict_xgboost_match
+
 
 
 # MODEL 1: LightGBM - train once per dataset; reuse across Streamlit reruns.
